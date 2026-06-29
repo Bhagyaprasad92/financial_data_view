@@ -11,8 +11,10 @@
     "generate-data": "node ./scripts/generate-data.js"
   },
   "dependencies": {
+    "mongoose": "^9.7.3",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "stream-json": "^3.4.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
